@@ -78,7 +78,7 @@ static float prompt_get_float(const char *prompt, float min, float max) {
 void getSensorDataStruct(SensorData *data, int size) {
     if (!data || size <= 0) return;
 
-    puts("MEDA Rover - Milestone 4");
+    puts("MEDA Rover");
     printf("Collecting %d readings. Provide a short label (max %d chars) for each.\n\n",
            size, LABEL_MAX_LEN);
 
